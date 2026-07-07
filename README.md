@@ -1,6 +1,6 @@
 # Hi, I'm Alam Sawame 👋
 
-Product-focused Full-stack Developer based in Saitama, Japan.
+Frontend / Full-stack Developer based in Saitama, Japan.
 
 I build practical web applications with a strong focus on usability, clarity, and solving real problems.  
 
@@ -31,8 +31,7 @@ I build practical web applications with a strong focus on usability, clarity, an
 Right now I’m focused on:
 - Building polished full-stack apps with Next.js
 - Strengthening backend fundamentals with Django and Python
-- Improving architecture decisions for scalable products
-- Creating portfolio-quality projects with clear real-world value
+- Creating projects with clear real-world value
 
 ## Languages
 
