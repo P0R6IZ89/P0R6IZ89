@@ -1,6 +1,6 @@
 # Hi, I'm Alam Sawame 👋
 
-Frontend / Full-stack Developer based in Saitama, Japan.
+Frontend / Full-stack Developer based in Japan.
 
 I build practical web applications with a strong focus on usability, clarity, and solving real problems.  
 
