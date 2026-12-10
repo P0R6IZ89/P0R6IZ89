@@ -6,7 +6,7 @@ I build practical web applications with a strong focus on usability, clarity, an
 
 ## About me
 
-- Based in Saitama, Japan
+- Based in Japan
 - Transitioning into software engineering
 - Focused on building real-world web applications
 - Interested in full-stack development, UX-focused products, and scalable app architecture
