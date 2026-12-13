@@ -37,7 +37,6 @@ Right now I’m focused on:
 
 - English
 - Japanese
-- Portuguese
 
 ## Connect with me
 
